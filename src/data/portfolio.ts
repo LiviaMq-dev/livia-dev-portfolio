@@ -21,12 +21,12 @@ export type Project = {
 export const portfolio = {
   about: [
     {
-      en: 'I’m Lívia, a Systems Analysis and Development student and a Full Stack developer in training. I focus on web development and digital solutions, applying front-end and back-end knowledge through practical projects and continuous learning.',
-      pt: 'Sou a Lívia, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedora Full Stack em formação. Meu foco é desenvolvimento web e soluções digitais, aplicando conhecimentos de front-end e back-end em projetos práticos e aprendizado contínuo.',
+      en: 'I’m Lívia, a Systems Analysis and Development graduate and a Full Stack developer. I focus on web development and digital solutions, applying front-end and back-end knowledge through practical projects and continuous learning.',
+      pt: 'Sou a Lívia, formada em Análise e Desenvolvimento de Sistemas e desenvolvedora Full Stack. Meu foco é desenvolvimento web e soluções digitais, aplicando conhecimentos de front-end e back-end em projetos práticos e aprendizado contínuo.',
     },
     {
-      en: 'I am currently pursuing a Technology degree in Systems Analysis and Development at Universidade Cruzeiro do Sul (UNICSUL), São Paulo – Brazil, and I complement my education with technical courses and hands-on projects. I am seeking opportunities to apply my skills in real-world projects, grow technically, and contribute with efficient and well-structured solutions in the technology field.',
-      pt: 'Atualmente curso Tecnólogo em Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul (UNICSUL), em São Paulo, e complemento minha formação com cursos técnicos e projetos práticos. Busco oportunidades para aplicar minhas habilidades em projetos reais, crescer tecnicamente e contribuir com soluções eficientes e bem estruturadas na área de tecnologia.',
+      en: 'I hold a Technology degree in Systems Analysis and Development from Universidade Cruzeiro do Sul (UNICSUL), São Paulo – Brazil, and I keep complementing my education with technical courses and hands-on projects. I am seeking opportunities to apply my skills in real-world projects, grow technically, and contribute with efficient and well-structured solutions in the technology field.',
+      pt: 'Sou formada como Tecnóloga em Análise e Desenvolvimento de Sistemas pela Universidade Cruzeiro do Sul (UNICSUL), em São Paulo, e sigo complementando minha formação com cursos técnicos e projetos práticos. Busco oportunidades para aplicar minhas habilidades em projetos reais, crescer tecnicamente e contribuir com soluções eficientes e bem estruturadas na área de tecnologia.',
     },
   ] as Text[],
   navigation: [
@@ -276,8 +276,8 @@ export const portfolio = {
       qualification: { en: 'Associate degree in Technology', pt: 'Tecnólogo' },
       institution: 'Universidade Cruzeiro do Sul (UNICSUL)',
       period: '2025 — 2026',
-      status: { en: '4th semester', pt: '4º semestre' },
-      done: false,
+      status: { en: 'Completed', pt: 'Concluído' },
+      done: true,
     },
     {
       program: { en: 'Digital Game Programming', pt: 'Programação de Jogos Digitais' },

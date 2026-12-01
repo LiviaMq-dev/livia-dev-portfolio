@@ -8,7 +8,7 @@ export const snippets: Snippet[] = [
     language: 'TypeScript',
     code: `const livia = {
   role: 'Full Stack Developer',
-  studying: 'Systems Analysis',
+  degree: 'Systems Analysis',
   stack: ['JavaScript', 'Python', 'Node.js'],
   focus: ['web', 'automation', 'AI'],
 }

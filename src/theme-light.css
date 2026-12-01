@@ -194,9 +194,11 @@ html.theme-switching *::after {
 :root[data-theme='light'] .chat-preview__header strong { color: var(--l-text); }
 :root[data-theme='light'] .chat-preview__header small,
 :root[data-theme='light'] .chat-preview__placeholder { color: var(--l-muted); }
-:root[data-theme='light'] .chat-preview__bubble { background: #24242c; color: #f2f2f5; }
-:root[data-theme='light'] .chat-preview__meta { color: #a1a1ab; }
-:root[data-theme='light'] .chat-preview__meta svg { color: #8f68ee; }
+:root[data-theme='light'] .chat-preview__bubble { background: #dccef9; color: #1d1433; }
+/* No tema claro a luz fica à esquerda, para não ficar atrás do balão */
+:root[data-theme='light'] .chat-preview::before { inset: auto 30% -60% -20%; }
+:root[data-theme='light'] .chat-preview__meta { color: #4d4266; }
+:root[data-theme='light'] .chat-preview__meta svg { color: #5216e4; }
 :root[data-theme='light'] .contact-direct { color: var(--l-text); }
 :root[data-theme='light'] .contact-direct small,
 :root[data-theme='light'] .contact-direct > svg { color: var(--l-muted); }
@@ -265,3 +267,35 @@ html.theme-switching *::after {
 /* Roxo pequeno sobre o lilás precisa ser um pouco mais escuro para manter contraste AA */
 :root[data-theme='light'] .section-title__index,
 :root[data-theme='light'] .marquee__star { color: var(--l-accent); }
+
+/* ---------- Sobre: brilhos e sombras em roxo claro (tema claro) ---------- */
+/* Degradê lavanda → roxo → rosa com grade branca que some em direção ao topo */
+:root[data-theme='light'] #sobre {
+  position: relative;
+  isolation: isolate;
+  background-image:
+    radial-gradient(ellipse 60% 70% at 8% 95%, rgba(150, 110, 245, .3), transparent 70%),
+    radial-gradient(ellipse 55% 65% at 95% 100%, rgba(125, 85, 240, .22), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 55% 60%, rgba(185, 160, 250, .14), transparent 75%),
+    linear-gradient(180deg, #fbfaff 0%, #f4effe 45%, #eee6fc 100%);
+}
+:root[data-theme='light'] #sobre::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .7) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .7) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center top;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  pointer-events: none;
+}
+:root[data-theme='light'] .about-me__visual {
+  border-color: #d8c6f4;
+  background: linear-gradient(145deg, #efe4fe 0%, #d9c6fa 100%);
+  box-shadow: 0 50px 100px -40px rgba(82, 22, 228, .6), 0 18px 40px -18px rgba(82, 22, 228, .35), 0 0 0 6px rgba(150, 110, 240, .08);
+}
+:root[data-theme='light'] .about-me__contact { box-shadow: 0 16px 34px -12px rgba(82, 22, 228, .6); }

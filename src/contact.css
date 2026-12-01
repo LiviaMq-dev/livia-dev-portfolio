@@ -154,7 +154,7 @@
   line-height: 1.5;
   transition: border-color .2s ease, box-shadow .2s ease;
 }
-.contact-field textarea { min-height: 140px; resize: vertical; }
+.contact-field textarea { min-height: 140px; max-height: 360px; resize: vertical; }
 .contact-field input::placeholder,
 .contact-field textarea::placeholder { color: #6e6e73; }
 .contact-field input[type='text']:focus,

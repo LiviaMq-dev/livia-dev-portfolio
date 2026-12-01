@@ -32,3 +32,34 @@
 #projetos .project-card { background-color: #000; }
 #contato .contact-field input[type='text'],
 #contato .contact-field textarea { background-color: #07050f; }
+
+/* Sobre (tema escuro): mesmo efeito do tema claro, com brilhos roxos que sobem do fundo e grade sutil */
+:root:not([data-theme='light']) #sobre {
+  position: relative;
+  isolation: isolate;
+  background-image:
+    radial-gradient(ellipse 60% 70% at 8% 95%, rgba(82, 22, 228, .09), transparent 70%),
+    radial-gradient(ellipse 55% 65% at 95% 100%, rgba(82, 22, 228, .07), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 55% 60%, rgba(110, 70, 230, .02), transparent 75%),
+    linear-gradient(180deg, #000 0%, #010006 45%, #03020b 100%);
+}
+:root:not([data-theme='light']) #sobre::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(150, 120, 245, .05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(150, 120, 245, .05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center top;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 45%, #000 100%);
+  pointer-events: none;
+}
+:root:not([data-theme='light']) .about-me__visual {
+  border-color: rgba(143, 104, 238, .35);
+  background: linear-gradient(145deg, #130b2b 0%, #1e1046 100%);
+  box-shadow: -40px 40px 100px -40px rgba(82, 22, 228, .34), -16px 18px 50px -20px rgba(82, 22, 228, .2), 0 0 70px -20px rgba(82, 22, 228, .18), 0 0 0 6px rgba(143, 104, 238, .04);
+}
+:root:not([data-theme='light']) .about-me__contact { color: #e4d9ff; box-shadow: 0 16px 34px -12px rgba(82, 22, 228, .7); }

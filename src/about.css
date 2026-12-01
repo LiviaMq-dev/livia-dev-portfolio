@@ -75,7 +75,7 @@
 .about-me__contact:hover { background: #5216e4; color: #fff; }
 @media (max-width: 900px) {
   .about-me__inner { grid-template-columns: 1fr; gap: 35px; }
-  .about-me__visual { max-width: 500px; }
+  .about-me__visual { max-width: 500px; order: 1; } /* no celular a imagem vem depois do texto */
   .about-me__heading h2 { font-size: clamp(42px, 8vw, 62px); }
   .about-me__rule { margin-top: 22px; }
 }
@@ -88,4 +88,9 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .about-me__contact { transition: none; }
+}
+/* Telas muito largas: a imagem para em 405px, então a coluna dela também para,
+   senão o espaço entre imagem e texto continua crescendo. Até 1440px fica igual ao notebook. */
+@media (min-width: 1441px) {
+  .about-me__inner { grid-template-columns: minmax(0, 405px) minmax(0, 1fr); gap: 140px; }
 }

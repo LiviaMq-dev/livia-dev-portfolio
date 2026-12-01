@@ -2,7 +2,15 @@
 .hero.shell { position: relative; overflow: hidden; isolation: isolate; }
 .hero__copy { position: relative; z-index: 1; }
 
-.hero-glow { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* Some suavemente no topo, para a luz não terminar numa linha reta embaixo da nav */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 180px);
+  mask-image: linear-gradient(180deg, transparent 0, #000 180px);
+}
 .hero-glow span {
   position: absolute;
   width: var(--size);
@@ -18,7 +26,8 @@
 .hero-glow span:nth-child(3) { --size: clamp(240px, 30vw, 440px); --duration: 25s; bottom: -30%; left: 34%; animation-delay: -15s; }
 
 :root { --glow-color: rgba(82, 22, 228, .22); }
-:root[data-theme='light'] { --glow-color: rgba(82, 22, 228, .2); }
+/* Tema claro: luzes mais fortes, porque no branco o roxo fraco quase some. */
+:root[data-theme='light'] { --glow-color: rgba(110, 66, 238, .36); --glow-opacity: .7; }
 
 @keyframes hero-glow-drift {
   0% { transform: translate(0, 0) scale(1); }

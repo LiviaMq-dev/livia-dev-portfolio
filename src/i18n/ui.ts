@@ -25,6 +25,11 @@ const en = {
   'hero.cvSoon': 'Résumé not available yet',
   'hero.soon': '{name}: link coming soon',
   'hero.availability': 'Links and résumé will be activated once the addresses and the file are provided.',
+  'hero.badge': 'Open to new opportunities',
+  'hero.now': 'Currently',
+  'hero.studying': 'Studying',
+  'hero.graduated': 'Graduated in',
+  'hero.featured': 'Featured project',
 
   'marquee.label': 'Areas of interest: development, artificial intelligence, automation and technology',
   'marquee.1': 'DEVELOPMENT',
@@ -148,6 +153,11 @@ const pt: Record<UiKey, string> = {
   'hero.cvSoon': 'Currículo ainda não disponível',
   'hero.soon': '{name}: link em breve',
   'hero.availability': 'Links e currículo serão ativados quando você fornecer os endereços e o arquivo.',
+  'hero.badge': 'Aberta a novas oportunidades',
+  'hero.now': 'Atualmente',
+  'hero.studying': 'Estudando',
+  'hero.graduated': 'Formada em',
+  'hero.featured': 'Projeto em destaque',
 
   'marquee.label': 'Áreas de interesse: desenvolvimento, inteligência artificial, automações e tecnologia',
   'marquee.1': 'DESENVOLVIMENTO',

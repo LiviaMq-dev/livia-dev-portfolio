@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Download, Github, Instagram, Linkedin } from 'lucide-react'
 import { useI18n } from '../i18n/I18nProvider'
+import { HeroFloats } from './HeroFloats'
 import { portfolio } from '../data/portfolio'
 
 type Typing = { lines: string[]; starts: number[] }
@@ -51,7 +52,9 @@ export function Hero() {
 
   return <section className="hero shell" id="inicio" aria-labelledby="hero-title">
     <div className="hero-glow" aria-hidden="true"><span /><span /><span /></div>
+    <HeroFloats />
     <div className="hero__copy">
+      <p className="hero-badge"><span className="hero-badge__dot" aria-hidden="true" />{t('hero.badge')}</p>
       <p className="hero__intro"><span className="sr-only">{lines[0]}</span><TypedLine index={0} progress={progress} typing={typing} /></p>
       <h1 id="hero-title"><span className="sr-only">{lines[1]} {lines[2]}</span><TypedLine index={1} progress={progress} typing={typing} /><TypedLine index={2} progress={progress} typing={typing} /></h1>
       <p className="hero__lead"><span className="sr-only">{lines[3]}</span><TypedLine index={3} progress={progress} typing={typing} /></p>
