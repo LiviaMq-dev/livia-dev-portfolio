@@ -121,7 +121,7 @@ export const portfolio = {
         en: '2D platform game with action, adventure and challenges tied to emotions.',
         pt: 'Jogo de plataforma 2D com ação, aventura e desafios ligados às emoções.',
       },
-      period: { en: 'Group final project', pt: 'TCC em grupo' },
+      period: { en: '2D platform game', pt: 'Jogo de plataforma 2D' },
       image: '/projects/mindover.png',
       imageAlt: { en: 'MindOver game scene in a forest, with the character facing a creature', pt: 'Cena do jogo MindOver em uma floresta, com a personagem diante de uma criatura' },
       gallery: [
