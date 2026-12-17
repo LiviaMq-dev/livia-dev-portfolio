@@ -95,7 +95,7 @@ export const portfolio = {
         en: 'Website for an animal physiotherapy and rehabilitation professional.',
         pt: 'Site para profissional de fisioterapia e reabilitação animal.',
       },
-      period: { en: 'Jul 2026', pt: 'Jul 2026' },
+      period: { en: 'Landing Page', pt: 'Landing Page' },
       image: '/projects/site-institucional.png',
       imageAlt: { en: 'Home page of the animal rehabilitation website with main headline and a dog photo', pt: 'Página inicial do site de reabilitação animal com chamada principal e foto de cachorro' },
       gallery: [
