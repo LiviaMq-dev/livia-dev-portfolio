@@ -33,7 +33,6 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   }, [lang])
 
   const setLang = useCallback((next: Lang) => {
-    try { localStorage.setItem('lang', next) } catch { /* sem armazenamento: vale só para esta visita */ }
     setLangState(next)
   }, [])
 

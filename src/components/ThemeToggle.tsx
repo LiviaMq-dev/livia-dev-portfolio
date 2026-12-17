@@ -23,7 +23,6 @@ export function ThemeToggle() {
     }
     root.dataset.theme = next
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', THEME_COLORS[next])
-    try { localStorage.setItem('theme', next) } catch { /* sem armazenamento: o tema vale só para esta visita */ }
     setTheme(next)
   }
 

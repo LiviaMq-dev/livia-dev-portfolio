@@ -6,21 +6,11 @@
     <meta name="theme-color" content="#000000" />
     <meta name="google" content="notranslate" />
     <script>
-      // Aplica o tema e o idioma salvos antes da renderização para evitar piscar a versão errada.
+      // Cada abertura começa em inglês e no tema escuro, antes da renderização.
       (function () {
-        var theme = 'dark'
-        try { if (localStorage.getItem('theme') === 'light') theme = 'light' } catch (e) {}
-        document.documentElement.dataset.theme = theme
-        if (theme === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        // Idioma: escolha salva ou, na primeira visita, o idioma do navegador.
-        var lang = 'en'
-        try {
-          var saved = localStorage.getItem('lang')
-          if (saved === 'pt' || saved === 'en') lang = saved
-          else if (/^pt/i.test(navigator.language || '')) lang = 'pt'
-        } catch (e) {}
-        document.documentElement.dataset.lang = lang
-        document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en'
+        document.documentElement.dataset.theme = 'dark'
+        document.documentElement.dataset.lang = 'en'
+        document.documentElement.lang = 'en'
         // Ao atualizar, o site sempre abre no topo: o navegador não restaura a rolagem
         // e a seção do menu (ex.: #contato) sai do endereço.
         if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
