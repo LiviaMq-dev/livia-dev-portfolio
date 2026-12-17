@@ -168,32 +168,6 @@ export const portfolio = {
       technologies: ['Python', 'Flask', 'YOLOv8', 'OpenCV', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
       href: 'https://liviamq-dev.github.io/camcore-web-preview/',
     },
-    {
-      title: { en: 'Calculator', pt: 'Calculadora' },
-      summary: {
-        en: 'Responsive web calculator with an adaptive interface and error handling.',
-        pt: 'Calculadora web responsiva com interface adaptável e tratamento de erros.',
-      },
-      period: { en: 'Feb 2026', pt: 'Fev 2026' },
-      image: '/projects/calculadora.png?v=de53742',
-      imageAlt: { en: 'Light calculator with rounded keys and a digital display', pt: 'Calculadora clara com teclas arredondadas e visor digital' },
-      details: [
-        {
-          en: 'Responsive web calculator built with HTML, CSS and JavaScript, with an interface that adapts to desktop, tablet and phone.',
-          pt: 'Calculadora web responsiva desenvolvida com HTML, CSS e JavaScript, com interface adaptável para desktop, tablet e celular.',
-        },
-        {
-          en: 'It implements math operations, percentage, decimal point, clear and delete last character. It handles division by zero and undefined operations.',
-          pt: 'Implementa operações matemáticas, porcentagem, ponto decimal, limpar e apagar o último caractere. Inclui tratamento de divisão por zero e operações indefinidas.',
-        },
-        {
-          en: 'The work involved DOM manipulation, click events, control flow and experience adjustments for mobile devices.',
-          pt: 'O desenvolvimento envolveu manipulação do DOM, eventos de clique, controle de fluxo e ajustes de experiência para dispositivos móveis.',
-        },
-      ],
-      technologies: ['HTML', 'CSS', 'JavaScript', 'DOM', { en: 'Responsive design', pt: 'Design responsivo' }],
-      href: 'https://liviamq-dev.github.io/Calculator/',
-    },
   ] as Project[],
   experience: [
     {
